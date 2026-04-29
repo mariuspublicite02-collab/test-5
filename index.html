@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marius & Sultana | 14 Noiembrie 2026</title>
+<meta name="description" content="Invitație oficială la nunta lui Marius și Sultana.">
+
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="overlay"></div>
+
+  <div class="hero-content reveal">
+    <p class="small">Invitație la nuntă</p>
+    <h1>Marius & Sultana</h1>
+    <p class="date">14 Noiembrie 2026</p>
+    <a href="#rsvp" class="btn">Confirmă prezența</a>
+  </div>
+</header>
+
+<!-- INVITATIE -->
+<section class="section reveal">
+  <h2>Dragi invitați</h2>
+  <p class="text">
+    Cu multă emoție și bucurie, vă invităm să fiți alături de noi
+    într-una dintre cele mai importante zile din viața noastră.
+    Prezența voastră va face această zi completă.
+  </p>
+</section>
+
+<!-- COUNTDOWN -->
+<section class="section alt reveal">
+  <h2>Până la marele eveniment</h2>
+  <div id="countdown" class="countdown"></div>
+</section>
+
+<!-- POVESTE -->
+<section class="section reveal">
+  <h2>Povestea noastră</h2>
+  <p class="text">
+    Unele povești încep simplu, iar apoi devin pentru totdeauna.
+    A noastră continuă acum cu cel mai frumos capitol.
+  </p>
+</section>
+
+<!-- GALERIE -->
+<section class="section reveal">
+  <h2>Galerie</h2>
+
+  <div class="gallery">
+    <img src="gallery1.jpg" alt="">
+    <img src="gallery2.jpg" alt="">
+    <img src="gallery3.jpg" alt="">
+    <img src="gallery4.jpg" alt="">
+    <img src="gallery5.jpg" alt="">
+    <img src="gallery6.jpg" alt="">
+  </div>
+</section>
+
+<!-- PROGRAM -->
+<section class="section alt reveal">
+  <h2>Programul zilei</h2>
+
+  <div class="program">
+    <div class="card"><span>16:00</span>Întâmpinarea invitaților</div>
+    <div class="card"><span>17:00</span>Ceremonia</div>
+    <div class="card"><span>18:00</span>Cina festivă</div>
+    <div class="card"><span>20:00</span>Petrecerea</div>
+  </div>
+</section>
+
+<!-- LOCATIE -->
+<section class="section reveal">
+  <h2>Locația evenimentului</h2>
+  <h3>Villa Garden, Chișinău</h3>
+
+  <iframe
+  src="https://www.google.com/maps?q=Villa+Garden+Chisinau&output=embed"
+  loading="lazy"></iframe>
+</section>
+
+<!-- RSVP -->
+<section class="section reveal" id="rsvp">
+  <h2>Confirmare participare</h2>
+
+  <form action="https://formsubmit.co/mariuspublicite02@gmail.com" method="POST">
+
+    <input type="text" name="Nume" placeholder="Nume complet" required>
+
+    <select name="Participare" required>
+      <option value="">Participați?</option>
+      <option>Da, particip</option>
+      <option>Nu pot participa</option>
+    </select>
+
+    <input type="number" name="Persoane" placeholder="Număr persoane">
+
+    <textarea name="Mesaj" rows="4" placeholder="Mesaj (opțional)"></textarea>
+
+    <input type="hidden" name="_subject" value="Confirmare Nuntă Marius & Sultana">
+    <input type="hidden" name="_captcha" value="false">
+
+    <button type="submit">Trimite confirmarea</button>
+  </form>
+</section>
+
+<footer>
+Marius & Sultana • 14 Noiembrie 2026
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
